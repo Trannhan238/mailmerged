@@ -12,7 +12,7 @@ import time
 
 # --- CẤU HÌNH ---
 FILE_EXCEL = 'CNdanh sach.xlsx'
-FILE_TEMPLATE = 'mau_giay_CN.docx'
+FILE_TEMPLATE = 'Template.docx'
 FOLDER_TEMP = 'Temp_Multi'
 FILE_FINAL_WORD = 'CN_TAT_CA_GIAY_CHUNG_NHAN.docx'
 FILE_FINAL_PDF = 'CN_TAT_CA_GIAY_CHUNG_NHAN.pdf'
